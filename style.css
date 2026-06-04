@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#223d7c,#1b345b);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:800px;
+    display:flex;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(68, 90, 123, 0.4);
+}
+
+/* LEFT SIDE */
+.left{
+    width:50%;
+    background:#50689c;
+    padding:40px;
+    color:white;
+}
+
+.left h1{
+    margin-bottom:10px;
+}
+
+.left p{
+    color:#9ca3af;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    margin-bottom:15px;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#22c55e;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#16a34a;
+}
+
+/* RIGHT SIDE */
+.right{
+    width:50%;
+    background:#2b3b5c;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    text-align:center;
+    color:white;
+}
+
+/* CIRCLE */
+.circle{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:10px solid #223a61;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    transition:0.4s;
+}
+
+#percent{
+    font-size:28px;
+}
+
+h3{
+    margin-top:15px;
+}
